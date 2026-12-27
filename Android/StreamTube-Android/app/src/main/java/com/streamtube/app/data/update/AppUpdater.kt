@@ -272,8 +272,8 @@ class AppUpdater(
     }
 
     companion object {
-        private const val REPO = "Avaneesh-Inamdar/Stream-Tube-Desktop"
-        private val ALLOWED_REPOS = listOf(REPO, "StreamTubeProject/Stream-Tube-Desktop")
+        private const val REPO = "duynguyenvp/Stream-Tube-Desktop"
+        private val ALLOWED_REPOS = listOf(REPO)
 
         /** Release notes as plain text: GitHub's Markdown without its marks, title and download line. */
         internal fun plainNotes(markdown: String): String = markdown.lines()
